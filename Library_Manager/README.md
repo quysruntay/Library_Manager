@@ -118,7 +118,7 @@ This project helped practice:
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
 - User Login
 - Reader Management
@@ -130,8 +130,8 @@ This project helped practice:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Nguyễn Quý**
 
-C++ Intern Project
+C++  Project
