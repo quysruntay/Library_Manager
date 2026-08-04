@@ -7,18 +7,15 @@ using namespace std;
 
 const string TEN_FILE = "data/books.txt";
 
-// =======================
 // Constructor
-// =======================
+
 
 Library::Library()
 {
 
 }
 
-// =======================
 // Hiển thị menu
-// =======================
 
 void Library::hienThiMenu()
 {
@@ -38,9 +35,7 @@ void Library::hienThiMenu()
     cout << "==========================================" << endl;
 }
 
-// =======================
 // Thêm sách
-// =======================
 
 void Library::themSach()
 {
