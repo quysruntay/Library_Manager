@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# Build
+Debug/
+Release/
+x64/
+x86/
+
+# Object files
+*.obj
+*.o
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.dll
+*.lib
+*.exp
+
+# User files
+*.user
+*.suo
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Logs
+*.log
